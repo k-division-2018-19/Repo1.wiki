@@ -9,15 +9,15 @@
 |4.|What kind of building blocks do you want to use?|blocks with geometrical shape|objective||
 |5.|Should the machine be portable or stationery?|portable|objective||
 |6.|How much weight should the block sustain?|machine should take a weight of 100g|constraint||
-|5.|What features do you want the robot to have?|machine should detect the blocks|function||
-|7.|How much are you willing to pay for the machine?|cost around 4000 Rupees|constraint||
-|8.|What could be the working conditions of machine?|work on smooth and rugged surface|objective||
-|9.|What should be the maximum height of castle that machine can build??|atleast two storied castle|function||
-|10.|What about the safety of machine?|machine should be safe to use|objective||
+|7.|What features do you want the robot to have?|machine should detect the blocks|function||
+|8.|How much are you willing to pay for the machine?|cost around 4000 Rupees|constraint||
+|9.|What could be the working conditions of machine?|work on smooth and rugged surface|objective||
+|10.|What should be the maximum height of castle that machine can build??|atleast two storied castle|function||
+|11.|What about the safety of machine?|machine should be safe to use|objective||
 
 
 
-## |Observation and from Lit. survey|Requirements|
+|Observation and from Lit. survey|Requirements|
 |:-------------------------------|:-----------:| 
 |1. Should sustain the weight of building blocks.|should sustain weight of around 100g of the block.|
 |2. based on the weight.|the machine should be handy|
