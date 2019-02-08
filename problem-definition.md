@@ -1,5 +1,5 @@
 # Problem Definition
-## designers: Priya Majali, Nidhi Telisara,Shiva Naik,  Nishant Raj
+## Designers: Priya Majali, Nidhi Telisara,Shiva Naik,  Nishant Raj
 ### Questions asked to clients for arrviving at objectives,constraints and functions.
 |Sr.No                            |Questions                            |This helps the designer to  |O/F/C  |
 |---------------------------------|-------------------------------------|----------------------------|-------|
@@ -19,16 +19,16 @@
 
 |Observation and from Lit. survey|Requirements|
 |:-------------------------------|:-----------:| 
-|1. Should sustain the weight of building blocks.|should sustain weight of around 100g of the block.|
-|2. based on the weight.|the machine should be handy|
-|3. cost efficiency.|Should cost around 4000 rupees.|
+|1. Should sustain the weight of building blocks.|Should sustain weight of around 100g of the block.|
+|2. Based on the weight.|She machine should be handy|
+|3. Cost efficiency.|Should cost around 4000 rupees.|
 
 ## Identify client’s objectives:-
 
 |Sl. No|Objectives|
 |:-----|:---------|
 |01|Builds a mini castle .|
-|02|machine should work on smooth and rugged surface.|
+|02|Machine should work on smooth and rugged surface.|
 |03|Precision and accuracy in building the castle.|
 |04|Portability.|
 
@@ -36,19 +36,19 @@
 
 Priority among various objectives is set through a technique called Pair-wise Comparison             Chart (PCC) 
 
-|Objectives|builds a mini castle|work on smooth and rugged surface|precision and accuracy in building a castle|portability|Score|
+|Objectives|Builds a mini castle|Work on smooth and rugged surface|Precision and accuracy in building a castle|Portability|Score|
 |:---------|:---------------:|:---:|:---------:|:-------:|:----:|
 |Builds a mini castle|***|1|1|1|3|
-|work on smooth and rugged surface|0|***|1|1|2|
-|precision and accuracy in building the castle|0|0|***|1|1|
+|Work on smooth and rugged surface|0|***|1|1|2|
+|Precision and accuracy in building the castle|0|0|***|1|1|
 |Portability|0|0|0|***|0|
 
 
 ### Rank the objectives in order of decreasing value of importance and the list is  
 1. Builds a mini castle
 2. Work on smooth and rugged surface.
-3. precision and accuracy in building the castle
-4. portability
+3. Precision and accuracy in building the castle
+4. Portability
 
 Based on the information gathered through interaction with client, initial survey and completing phase the problem definition is formulated as follows :-
 
@@ -75,7 +75,7 @@ Based on the information gathered through interaction with client, initial surve
 ## Establish functions 
 
 1. The machine should detect the blocks of a particular geometric shape(i.e) cubes,cups.
-2. semi-automatic.
+2. Semi-automatic.
 3. machine should have 360 degree rotation.
 4. Build a two storied castle or more.
 5. Indication on completion of castle with beep.
