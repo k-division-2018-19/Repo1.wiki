@@ -80,14 +80,14 @@ Based on the information gathered through interaction with client, initial surve
 4. Build a two storied castle or more.
 5. Indication on completion of castle with beep.
 6. It should be compatible to make castle of different patterns.
-7. 
+7. Detect colour of the blocks.
 
 |Problems definition version 1.3|
 |:-----------------------------:|
-|Design a castle building robot which makes a mini castle of cups,legos and works on smooth and rugged surface, builds a castle with precision and accuracy in building a castle and is portable. The size of robot should be 30x30x30cm and should sustain a weight of around 100g. It can only use the materials provided.The robot should be able to detect the blocks, should be semi-automatic, should have 360 degree rotation , build a two storied castle or more, indicate on completion of castle with a beep, It should be compatible to make castle of different patters.
+|Design a castle building robot which makes a mini castle of cups,legos and works on smooth and rugged surface, builds a castle with precision and accuracy in building a castle and is portable. The size of robot should be 30x30x30cm and should sustain a weight of around 100g. It can only use the materials provided.The robot should be able to detect the blocks, should be semi-automatic, should have 360 degree rotation , build a two storied castle or more, indicate on completion of castle with a beep, It should be compatible to make castle of different patters and detect the colour of the block|
 
 
 |problem statement|
 |:-----------------------------:|
-|Design a castle building robot which works on smooth and rugged surface, builds the castle with precision and accuracy,is durable and portable. The size of robot should be 30x30x30cm and should sustain a weight of around 100g. It can only use the materials provided.The robot should be able to detect the blocks, should be semi-automatic, should have 360 degree rotation , build a two storied castle or more,indicate on completion of castle with a beep, It should be compatible to make castle of different patters.|
+|Design a castle building robot which works on smooth and rugged surface, builds the castle with precision and accuracy,is durable and portable. The size of robot should be 30x30x30cm and should sustain a weight of around 100g. It can only use the materials provided.The robot should be able to detect the blocks, should be semi-automatic, should have 360 degree rotation , build a two storied castle or more,indicate on completion of castle with a beep, It should be compatible to make castle of different patters and detect the colour of the block.| 
 
