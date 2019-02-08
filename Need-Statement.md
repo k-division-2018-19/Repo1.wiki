@@ -1,4 +1,6 @@
 # **NEED STATEMENT**
+A student team is willing to build a castle building robot for an upcoming project competition.The building blocks could be paper cups, lego blocks,etc.
+
 ## **GATHERING PERTINENT INFORMATION**
 ### **Introduction**
 Building and construction is one of the major industries around the world. In this fast moving life construction industry is also growing rapidly. But the labours in the construction industry are not sufficient. In the construction industry, during the work in tall buildings or in the sites where there is more risky situation like interior area in the city.
