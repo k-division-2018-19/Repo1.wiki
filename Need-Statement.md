@@ -81,4 +81,6 @@ Looking at the market quality,efficiency,built quality and user friendliness of 
 
 3.https://www.robots.com/applications/pick-and-place written by an Anonymous writer.
 
+
+
  
