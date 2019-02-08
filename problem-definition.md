@@ -4,7 +4,7 @@
 |Sr.No                            |Questions                            |This helps the designer to  |O/B/C  |
 |---------------------------------|-------------------------------------|----------------------------|-------|
 |1.|What are your basic requirements?|The machine should pick and place blocks to make a castle|objective||
-|2.|What should be the size of robot?|25X25X25|constraint||
+|2.|What should be the size of robot?|25X25X25 cm|constraint||
 |3.|Should the machine be automatic or manual?|semi-automatic|function||
 |4.|What kind of building blocks do you want to use?|blocks with geometrical shape|objective||
 |5.|Should the machine be portable or stationery?|portable|objective||
@@ -27,9 +27,9 @@
 
 |Sl. No|Objectives|
 |:-----|:---------|
-|01|The machine should be portable.|
+|01|Builds a mini castle .|
 |02|machine should work on smooth and rugged surface.|
-|03|Precision and accuracy.|
+|03|Precision and accuracy in building the castle.|
 |04|Durability.|
 
 ## Prioritize the identified design objectives
@@ -38,15 +38,15 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 |Objectives|Portable|work on smooth and rugged surface|precision and accuracy|durability|Score|
 |:---------|:---------------:|:---:|:---------:|:-------:|:----:|
-|Portable|***|0|0|0|0|
+|Builds a miniature of castle|***|0|0|0|0|
 |work on smooth and rugged surface|1|***|1|1|3|
-|precision and accuracy|1|0|***|1|2|
-|durability|1|0|0|***|1|
+|precision and accuracy in building the castle|1|0|***|1|2|
+|Portable|1|0|0|***|1|
 
 
 ### Rank the objectives in order of decreasing value of importance and the list is  
 1. Work on smooth and rugged surface.
-2. precision and accuracy
+2. precision and accuracy in building the castle
 3. durability
 4. portability
 
@@ -74,14 +74,15 @@ Based on the information gathered through interaction with client, initial surve
 
 ## Establish functions 
 
-1. The machine should detect the blocks.
+1. The machine should detect the blocks of a particular geometric shape(i.e) cubes,cups.
 2. semi-automatic.
 3. machine should have 360 degree rotation.
 4. Build a two storied castle or more.
+5. 
 
 |Problems definition version 1.3|
 |:-----------------------------:|
-|Design a castle building robot which works on smooth and rugged surface, builds a castle with precision and accuracy,is durable and portable. The size of robot should be 25X25X25cm and should sustain a weight of around 100g. It should use only the materials provided.The robot should be able to detect the blocks, should be semi-automatic, should have 360 degree rotation and build a two storied castle or more.|
+|Design a castle building robot which works on smooth and rugged surface, builds a castle with precision and accuracy in building a castle,is durable and portable. The size of robot should be 25X25X25cm and should sustain a weight of around 100g. It should use only the materials provided.The robot should be able to detect the blocks, should be semi-automatic, should have 360 degree rotation and build a two storied castle or more.|
 
 |problem statement|
 |:-----------------------------:|
