@@ -5,7 +5,7 @@
 |---------------------------------|-------------------------------------|----------------------------|-------|
 |1.|What are your basic requirements?|The machine should pick and place blocks to make a castle|objective||
 |2.|What should be the size of robot?|25X25X25|constraint||
-|3.|Should the machine be automatic or manual?|optional|function||
+|3.|Should the machine be automatic or manual?|semi-automatic|function||
 |4.|What kind of building blocks do you want to use?|blocks with geometrical shape|objective||
 |5.|Should the machine be portable or stationery?|portable|objective||
 |6.|How much weight should the block sustain?|machine should take a weight of 100g|constraint||
