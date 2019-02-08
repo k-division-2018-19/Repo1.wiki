@@ -45,9 +45,9 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 
 ### Rank the objectives in order of decreasing value of importance and the list is  
-1. Work on smooth and rugged surface.
-2. precision and accuracy in building the castle
-3. durability
+1. Builds a mini castle
+2. Work on smooth and rugged surface.
+3. precision and accuracy in building the castle
 4. portability
 
 Based on the information gathered through interaction with client, initial survey and completing phase the problem definition is formulated as follows :-
@@ -79,7 +79,8 @@ Based on the information gathered through interaction with client, initial surve
 3. machine should have 360 degree rotation.
 4. Build a two storied castle or more.
 5. Indication on completion of castle with beep.
-6. It should be compatible to make castle of different patters.
+6. It should be compatible to make castle of different patterns.
+
 |Problems definition version 1.3|
 |:-----------------------------:|
 |Design a castle building robot which makes a mini castle of cups,legos and works on smooth and rugged surface, builds a castle with precision and accuracy in building a castle and is portable. The size of robot should be 25X25X25cm and should sustain a weight of around 100g. It can only use the materials provided.The robot should be able to detect the blocks, should be semi-automatic, should have 360 degree rotation , build a two storied castle or more, indicate on completion of castle with a beep, It should be compatible to make castle of different patters.
