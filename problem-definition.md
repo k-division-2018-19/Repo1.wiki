@@ -18,7 +18,7 @@
 
 
 ## |Observation and from Lit. survey|Requirements|
-|:-------------------------------|:-----------| 
+|:-------------------------------|:-----------:| 
 |1. Should sustain the weight of building blocks.|should sustain weight of around 100g of the block.|
 |2. based on the weight.|the machine should be handy|
 |3. cost efficiency.|Should cost around 4000 rupees.|
