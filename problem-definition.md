@@ -89,4 +89,4 @@ Based on the information gathered through interaction with client, initial surve
 
 |problem statement|
 |:-----------------------------:|
-|Design a castle building robot which is safe to use,remote controlled and cost efficient. It should also be portable.The size of the robot should be around 25X25X25 cm, it should sustain the weight of block and cost of the machine should be around 4000 Rupees. The robot should detect the blocks for building castle, it should work on smooth and rugged surface and also indicate when the battery is low and build a two storied castle or more.|
+|Design a castle building robot which is safe to use,remote controlled and cost efficient. It should be portable.The size of the robot should be around 25X25X25 cm, it should sustain the weight of block and cost of the machine should be around 4000 Rupees. The robot should detect the blocks for building castle, it should work on smooth and rugged surface and also indicate when the battery is low and build a two storied castle or more.|
