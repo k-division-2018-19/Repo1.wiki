@@ -41,7 +41,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 |Builds a mini castle|***|1|1|1|3|
 |work on smooth and rugged surface|0|***|1|1|2|
 |precision and accuracy in building the castle|0|0|***|1|1|
-|Portablility|0|0|0|***|0|
+|Portability|0|0|0|***|0|
 
 
 ### Rank the objectives in order of decreasing value of importance and the list is  
