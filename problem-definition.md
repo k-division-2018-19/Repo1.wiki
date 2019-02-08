@@ -4,7 +4,7 @@
 |Sr.No                            |Questions                            |This helps the designer to  |O/B/C  |
 |---------------------------------|-------------------------------------|----------------------------|-------|
 |1.|What are your basic requirements?|the machine should pick and place blocks|design machine|objective||
-|2.|What should be the size of robot?|20X20X20|constraint||
+|2.|What should be the size of robot?|25X25X25|constraint||
 |3.|should the machine be automatic or remote controlled?|remote controlled|objective||
 |4.|What kind of building blocks do you want to use?|blocks with geometrical shape|objective||
 |5.|should the machine be portable or stationery?|portable|objective||
