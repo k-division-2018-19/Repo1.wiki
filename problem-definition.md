@@ -1,7 +1,7 @@
 # Problem Definition
 ## designers: Priya Majali, Nidhi Telisara,Shiva Naik,  Nishant Raj
 ### Questions asked to clients for arrviving at objectives,constraints and functions.
-|Sr.No                            |Questions                            |This helps the designer to  |O/B/C  |
+|Sr.No                            |Questions                            |This helps the designer to  |O/F/C  |
 |---------------------------------|-------------------------------------|----------------------------|-------|
 |1.|What are your basic requirements?|The machine should pick and place blocks to make a castle|objective||
 |2.|What should be the size of robot?|25X25X25 cm|constraint||
