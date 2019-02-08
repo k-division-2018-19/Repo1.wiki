@@ -39,7 +39,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 |Objectives|Portable|work on smooth and rugged surface|precision and accuracy|durability|Score|
 |:---------|:---------------:|:---:|:---------:|:-------:|:----:|
 |Portable|***|0|0|0|0|
-|work on smooth and rugged surface|1|***|1|1|4|
+|work on smooth and rugged surface|1|***|1|1|3|
 |precision and accuracy|1|0|***|1|2|
 |durability|1|0|0|***|1|
 
