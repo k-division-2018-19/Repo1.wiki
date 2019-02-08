@@ -1,5 +1,6 @@
-# **GATHERING PERTINENT INFORMATION**
-## **Introduction**
+# **NEED STATEMENT**
+## **GATHERING PERTINENT INFORMATION**
+### **Introduction**
 Building and construction is one of the major industries around the world. In this fast moving life construction industry is also growing rapidly. But the labours in the construction industry are not sufficient. In the construction industry, during the work in tall buildings or in the sites where there is more risky situation like interior area in the city.
 The construction industry is labour-intensive and conducted in dangerous situations; therefore the importance of construction robotics has been realised and grown rapidly. Applications and activities of robotics and automation in this construction industry started in the early 90‟s aiming to optimize equipment operations, improve safety, enhance perception of workspace and furthermore, ensure quality environment for building occupant. After this, the advances in the robotics and automation in the construction industry has grown rapidly.
 # **BENEFITS OF CASTLE BUILDING ROBOT**
@@ -18,6 +19,17 @@ The Builder Robot is a complete mobile robotics platform and includes an arm w
 
 The main parts of the builder robot are the sensory systems, locomotor systems, arm with gripper and the on-board computer running the Ikaros system (Balkenius, et al. 2010). Each camera is mounted on a servo that allows it to move up or down. The robot can also measure the voltage and the current it uses. This can be used to estimate the power used by the robot at any time. In addition, all servos provides information about their current position, their temperature and other data.The locomotion system uses a holonomic drive system with four Mecanum wheels mounted on servos. This allows the robot to move in any direction on the ground.The arm has five degrees of freedom and a gripper that allows it to pick up and manipulate objects. The arm and gripper is controlled using seven servos. Each servo system provides feedback about the current position of each joint.The Builder Robot has a Mac Mini on board that is modified to run off battery. There is an Arduino Mega that is used to control the LED strip around the body of the robot.
 
+## **In-situ Fabricator Robot Builder for Construction Jobs**
+
+Robots could replace construction workers in the future. Take In-situ Fabricator for instance. It is a robot builder that can move around building sites automatically and make structures. It lays bricks into pre-programmed structures. It uses sensors and onboard computers for 3D mapping. IF is capable of adapting to minor design variations.
+
+![nishant](http://www.roboticgizmos.com/wp-content/uploads/2015/10/22/if-robot.gif)
+
+## **4 Axis Robot Arm DIY**
+
+I made this project mainly to learn using servos with arduino. Of course I could buy robot arm kit like MeArm and start programming, but making it from scratch teach you more. I wanted design the arm simple as possible and that's why I chose 4 axis build. Idea for pinch mechanism came from small tweezers. Arm accuracy is not best possible but good enough for practice purposes. Using better quality servos, advanced programming and more sturdier building components, accuracy can be improved significantly.
+
+![Shiva](http://linksprite.com/wiki/images/thumb/c/c1/Palletizing_Robot_Arm_A.jpg/500px-Palletizing_Robot_Arm_A.jpg)
 
 ## **Working Principle**
 The basic function of a castle building robot is done by its joints. Joints are analogous to human joints and are used to join the two consecutive rigid bodies in the robot. They can be rotary joint or linear joint. To add a joint to any link of a robot, we need to know about the degrees of freedom and degrees of movement for that body part. Degrees of freedom implement the linear and rotational movement of the body and Degrees of movement imply the number of axis the body can move.A simple pick and place robot consists of two rigid bodies on a moving base, connected together with rotary joint. A rotary joint is a one which provides rotation in 360 degrees around any one of the axes.
@@ -83,6 +95,13 @@ Looking at the market quality,efficiency,built quality and user friendliness of 
 2.https://www.elprocus.com/pick-n-place-robot/ written by an Anonymous writer.
 
 3.https://www.robots.com/applications/pick-and-place written by an Anonymous writer.
+
+YOUTUBE
+
+4.https://youtu.be/rRRQp8YUqT0
+
+5.https://youtu.be/loFSmJO3Hhk
+
 
 
 
