@@ -4,7 +4,7 @@
 |Sr.No                            |Questions                            |This helps the designer to  |O/F/C  |
 |---------------------------------|-------------------------------------|----------------------------|-------|
 |1.|What are your basic requirements?|The machine should pick and place blocks to make a castle|objective||
-|2.|What should be the size of robot?|25X25X25 cm|constraint||
+|2.|What should be the size of robot?|30x30x30 cm|constraint||
 |3.|Should the machine be automatic or manual?|semi-automatic|function||
 |4.|What kind of building blocks do you want to use?|blocks with geometrical shape|constraint||
 |5.|Should the machine be portable or stationery?|portable|objective||
@@ -59,7 +59,7 @@ Based on the information gathered through interaction with client, initial surve
 
 ## Identify constraints
 
-1. The size of the robot should be around 25X25X25 cm.
+1. The size of the robot should be around 30x30x30 cm.
 2. The machine should sustain a weight of around 100g of the block. 
 3. The cost of the robot should be around 4000 Rupees.
 4. Use only the materials provided.
