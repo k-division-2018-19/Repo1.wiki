@@ -67,10 +67,13 @@ Basic components used:
 
 Controller: It is used to control the actuators based on the sensor feedback and thus control the motion of each and every joint and eventually the movement of the end affector.
 
-|   Mechanical   |   Electrical   |   Working mechanism   |
+|   COMPONENTS  |   Working mechanism   |  Links |
 |   ------   |   ----   |   ---   |
-|rover|actuators |main body|
-|End effector    |    sensors     | 
+| Rover| It is the main body of the robot consisting of several rigid bodies like a cylinder or a sphere, joints and links.|https://www.elprocus.com/pick-n-place-robot/|
+|End effector|In robotics, an end effector is the device at the end of a robotic arm, designed to interact with the environment. |https://en.wikipedia.org/wiki/Robot_end_effector|
+|Actuators|An actuator is a motor that converts energy into torque which then moves or controls a mechanism or a system into which it has been incorporated.|http://www.tigertek.com/servo-motor-resources/how-actuators-work-in-motion-control.html|
+|Sensors|Robotic sensors are used to estimate a robot's condition and environment. These signals are passed to a controller to enable appropriate behavior.|https://en.wikipedia.org/wiki/Robotic_sensors|
+|Controller|The controller functions as the "brain" of the robot. The controller can also network to other systems, so that the robot may work together with other machines, processes, or robots.|http://www.electronicsteacher.com/robotics/robotics-technology/controllers.php|
 
 # **Direct solution to problem**
 
