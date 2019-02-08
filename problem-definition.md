@@ -36,9 +36,9 @@
 
 Priority among various objectives is set through a technique called Pair-wise Comparison             Chart (PCC) 
 
-|Objectives|Portable|work on smooth and rugged surface|precision and accuracy|durability|Score|
+|Objectives|builds a mini castle|work on smooth and rugged surface|precision and accuracy in building a castle|portable|Score|
 |:---------|:---------------:|:---:|:---------:|:-------:|:----:|
-|Builds a miniature of castle|***|0|0|0|0|
+|Builds a mini castle|***|0|0|0|0|
 |work on smooth and rugged surface|1|***|1|1|3|
 |precision and accuracy in building the castle|1|0|***|1|2|
 |Portable|1|0|0|***|1|
@@ -55,7 +55,7 @@ Based on the information gathered through interaction with client, initial surve
 
 |Problem version 1.1|
 |:-----------------:| 
-|Design a castle building robot which works on smooth and rugged surface, builds castle with precision and accuracy,is durable and portable.|
+|Design a castle building robot which makes a mini castle of cups/legos, works on smooth and rugged surface, builds castle with precision and accuracy in building the castle and is  portable.|
 
 ## Identify constraints
 
@@ -67,7 +67,7 @@ Based on the information gathered through interaction with client, initial surve
 
 |Problem definition version  1.2|
 |:-----------------------------:|
-| Design a castle building robot which works on smooth and rugged surface, builds a castle with precision and accuracy,is durable and portable. The size of robot should be 25X25X25cm and should sustain a weight of around 100g. It should use only the materials provided.|
+| Design a castle building robot which makes a mini castle and works on smooth and rugged surface, builds a castle with precision and accuracy in building a castle and portable. The size of robot should be 25X25X25cm and should sustain a weight of around 100g. It should use only the materials provided.|
 
 
 
@@ -78,12 +78,14 @@ Based on the information gathered through interaction with client, initial surve
 2. semi-automatic.
 3. machine should have 360 degree rotation.
 4. Build a two storied castle or more.
-5. 
-
+5. Indication on completion of castle with beep.
+6. It should be compatible to make castle of different patters.
 |Problems definition version 1.3|
 |:-----------------------------:|
-|Design a castle building robot which works on smooth and rugged surface, builds a castle with precision and accuracy in building a castle,is durable and portable. The size of robot should be 25X25X25cm and should sustain a weight of around 100g. It should use only the materials provided.The robot should be able to detect the blocks, should be semi-automatic, should have 360 degree rotation and build a two storied castle or more.|
+|Design a castle building robot which makes a mini castle of cups,legos and works on smooth and rugged surface, builds a castle with precision and accuracy in building a castle and is portable. The size of robot should be 25X25X25cm and should sustain a weight of around 100g. It can only use the materials provided.The robot should be able to detect the blocks, should be semi-automatic, should have 360 degree rotation , build a two storied castle or more, indicate on completion of castle with a beep, It should be compatible to make castle of different patters.
+
 
 |problem statement|
 |:-----------------------------:|
-|Design a castle building robot which works on smooth and rugged surface, builds the castle with precision and accuracy,is durable and portable. The size of robot should be 25X25X25cm and should sustain a weight of around 100g. It should use only the materials provided.The robot should be able to detect the blocks, should be semi-automatic, should have 360 degree rotation and build a two storied castle or more.|
+|Design a castle building robot which works on smooth and rugged surface, builds the castle with precision and accuracy,is durable and portable. The size of robot should be 25X25X25cm and should sustain a weight of around 100g. It can only use the materials provided.The robot should be able to detect the blocks, should be semi-automatic, should have 360 degree rotation , build a two storied castle or more,indicate on completion of castle with a beep, It should be compatible to make castle of different patters.|
+
