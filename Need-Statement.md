@@ -2,6 +2,9 @@
 ## **Introduction**
 Building and construction is one of the major industries around the world. In this fast moving life construction industry is also growing rapidly. But the labours in the construction industry are not sufficient. In the construction industry, during the work in tall buildings or in the sites where there is more risky situation like interior area in the city.
 The construction industry is labour-intensive and conducted in dangerous situations; therefore the importance of construction robotics has been realised and grown rapidly. Applications and activities of robotics and automation in this construction industry started in the early 90‟s aiming to optimize equipment operations, improve safety, enhance perception of workspace and furthermore, ensure quality environment for building occupant. After this, the advances in the robotics and automation in the construction industry has grown rapidly.
+# **BENEFITS OF CASTLE BUILDING ROBOT**
+* The consistency at which a pick and place robot is able to complete assembly, quality control, packaging and other material handling processes improves the overall quality of production and reduces downtime due to errors.
+* The two main benefits of pick and place robots are speed and consistency.
 
 # **Existing solutions for the problem**
 
