@@ -5,7 +5,7 @@
 |---------------------------------|-------------------------------------|----------------------------|-------|
 |1.|What are your basic requirements?|The machine should pick and place blocks to make a castle|objective||
 |2.|What should be the size of robot?|25X25X25|constraint||
-|3.|Should the machine be automatic or remote controlled?|remote controlled|function||
+|3.|Should the machine be automatic or manual?|optional|function||
 |4.|What kind of building blocks do you want to use?|blocks with geometrical shape|objective||
 |5.|Should the machine be portable or stationery?|portable|objective||
 |6.|How much weight should the block sustain?|machine should take a weight of 100g|constraint||
@@ -14,15 +14,14 @@
 |8.|What could be the working conditions of machine?|work on smooth and rugged surface|objective||
 |9.|What should be the maximum height of castle that machine can build??|atleast two storied castle|function||
 |10.|What about the safety of machine?|machine should be safe to use|objective||
-|11.|
 
 
-|Observation and from Lit. survey|Requirements|
+
+## |Observation and from Lit. survey|Requirements|
 |:-------------------------------|:-----------| 
-|1. Should sustain the weight of building blocks.|strength of the machine should be more.|
-|2. Portable.|the machine should be handy|
-
-
+|1. Should sustain the weight of building blocks.|should sustain weight of around 100g of the block.|
+|2. based on the weight.|the machine should be handy|
+|3. cost efficiency.|Should cost around 4000 rupees.|
 
 ## Identify client’s objectives:-
 
@@ -56,7 +55,7 @@ Based on the information gathered through interaction with client, initial surve
 
 |Problem version 1.1|
 |:-----------------:| 
-|Design a castle building robot which is safe to use,remote controlled and cost efficient. It should also be portable.|
+|Design a castle building robot which works on smooth and rugged surface, builds castle with precision and accuracy,is durable and portable.|
 
 ## Identify constraints
 
@@ -68,7 +67,7 @@ Based on the information gathered through interaction with client, initial surve
 
 |Problem definition version  1.2|
 |:-----------------------------:|
-| Design a castle building robot which is safe to use,remote controlled and cost efficient. It should also be portable.. The size of the robot should be around 25X25X25 cm, it should sustain the weight of block and cost of the machine should be around 4000 Rupees.|
+| Design a castle building robot which works on smooth and rugged surface, builds a castle with precision and accuracy,is durable and portable. The size of robot should be 25X25X25cm and should sustain a weight of around 100g. It should use only the materials provided.|
 
 
 
@@ -76,14 +75,14 @@ Based on the information gathered through interaction with client, initial surve
 ## Establish functions 
 
 1. The machine should detect the blocks.
-2. automated or manual.
+2. semi-automatic.
 3. machine should have 360 degree rotation.
 4. Build a two storied castle or more.
 
 |Problems definition version 1.3|
 |:-----------------------------:|
-|Design a castle building robot which is safe to use,remote controlled and cost efficient. It should also be portable.The size of the robot should be around 25X25X25 cm, it should sustain the weight of block and cost of the machine should be around 4000 Rupees. The robot should detect the blocks for building castle, it should work on smooth and rugged surface and also indicate when the battery is low and build a two storied castle or more.|
+|Design a castle building robot which works on smooth and rugged surface, builds a castle with precision and accuracy,is durable and portable. The size of robot should be 25X25X25cm and should sustain a weight of around 100g. It should use only the materials provided.The robot should be able to detect the blocks, should be semi-automatic, should have 360 degree rotation and build a two storied castle or more.|
 
 |problem statement|
 |:-----------------------------:|
-|Design a castle building robot which is safe to use,remote controlled and cost efficient. It should be portable.The size of the robot should be around 25X25X25 cm, it should sustain the weight of block and cost of the machine should be around 4000 Rupees. The robot should detect the blocks for building castle, it should work on smooth and rugged surface and also indicate when the battery is low and build a two storied castle or more.|
+|Design a castle building robot which works on smooth and rugged surface, builds the castle with precision and accuracy,is durable and portable. The size of robot should be 25X25X25cm and should sustain a weight of around 100g. It should use only the materials provided.The robot should be able to detect the blocks, should be semi-automatic, should have 360 degree rotation and build a two storied castle or more.|
