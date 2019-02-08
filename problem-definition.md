@@ -30,7 +30,7 @@
 |01|Builds a mini castle .|
 |02|machine should work on smooth and rugged surface.|
 |03|Precision and accuracy in building the castle.|
-|04|Durability.|
+|04|Portability.|
 
 ## Prioritize the identified design objectives
 
@@ -38,10 +38,10 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 |Objectives|builds a mini castle|work on smooth and rugged surface|precision and accuracy in building a castle|portable|Score|
 |:---------|:---------------:|:---:|:---------:|:-------:|:----:|
-|Builds a mini castle|***|0|0|0|0|
-|work on smooth and rugged surface|1|***|1|1|3|
-|precision and accuracy in building the castle|1|0|***|1|2|
-|Portable|1|0|0|***|1|
+|Builds a mini castle|***|1|1|1|3|
+|work on smooth and rugged surface|0|***|1|1|2|
+|precision and accuracy in building the castle|0|0|***|1|1|
+|Portable|0|0|0|***|0|
 
 
 ### Rank the objectives in order of decreasing value of importance and the list is  
