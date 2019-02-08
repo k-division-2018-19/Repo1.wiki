@@ -3,53 +3,53 @@
 ### Questions asked to clients for arrviving at objectives,constraints and functions.
 |Sr.No                            |Questions                            |This helps the designer to  |O/B/C  |
 |---------------------------------|-------------------------------------|----------------------------|-------|
-|1.|What are your basic requirements?|The machine should pick and place blocks|Design machine|objective||
+|1.|What are your basic requirements?|The machine should pick and place blocks to make a castle|objective||
 |2.|What should be the size of robot?|25X25X25|constraint||
-|3.|Should the machine be automatic or remote controlled?|remote controlled|objective||
+|3.|Should the machine be automatic or remote controlled?|remote controlled|function||
 |4.|What kind of building blocks do you want to use?|blocks with geometrical shape|objective||
 |5.|Should the machine be portable or stationery?|portable|objective||
-|6.|How much weight should the block sustain?|machine should take the weight of blocks|constraint||
+|6.|How much weight should the block sustain?|machine should take a weight of 100g|constraint||
 |5.|What features do you want the robot to have?|machine should detect the blocks|function||
 |7.|How much are you willing to pay for the machine?|cost around 4000 Rupees|constraint||
-|8.|What could be the working conditions of machine?|work on smooth and rugged surface|function||
+|8.|What could be the working conditions of machine?|work on smooth and rugged surface|objective||
 |9.|What should be the maximum height of castle that machine can build??|atleast two storied castle|function||
 |10.|What about the safety of machine?|machine should be safe to use|objective||
-|11.|What about battery back up and status?|notification about battery low status|function||
+|11.|
 
 
 |Observation and from Lit. survey|Requirements|
 |:-------------------------------|:-----------| 
 |1. Should sustain the weight of building blocks.|strength of the machine should be more.|
-|2. Portable and compatible.|the machine should be handy|
-|3. Battery backup|It should have long battery backup.|
+|2. Portable.|the machine should be handy|
+
 
 
 ## Identify client’s objectives:-
 
 |Sl. No|Objectives|
 |:-----|:---------|
-|01|The machine should be portable and stationary.|
-|02|It should work on remote control.|
-|03|It should be cost efficient.|
-|04|Safety of the machine is very important.|
+|01|The machine should be portable.|
+|02|machine should work on smooth and rugged surface.|
+|03|Precision and accuracy.|
+|04|Durability.|
 
 ## Prioritize the identified design objectives
 
 Priority among various objectives is set through a technique called Pair-wise Comparison             Chart (PCC) 
 
-|Objectives|Portable|cost efficient|Safety|remote control|Score|
+|Objectives|Portable|work on smooth and rugged surface|precision and accuracy|durability|Score|
 |:---------|:---------------:|:---:|:---------:|:-------:|:----:|
-|Portable|***|1|0|0|1|
-|Cost efficient|0|***|0|1|1|
-|Safety|1|1|***|1|3|
-|Remote control|1|1|0|***|2|
+|Portable|***|0|0|0|0|
+|work on smooth and rugged surface|1|***|1|1|4|
+|precision and accuracy|1|0|***|1|2|
+|durability|1|0|0|***|1|
 
 
 ### Rank the objectives in order of decreasing value of importance and the list is  
-1. Safety
-2. Remote control 
-3. Cost efficient
-4. Portability
+1. Work on smooth and rugged surface.
+2. precision and accuracy
+3. durability
+4. portability
 
 Based on the information gathered through interaction with client, initial survey and completing phase the problem definition is formulated as follows :-
 
@@ -61,10 +61,9 @@ Based on the information gathered through interaction with client, initial surve
 ## Identify constraints
 
 1. The size of the robot should be around 25X25X25 cm.
-
-2. The machine should sustain weight of the block. 
-
+2. The machine should sustain a weight of around 100g of the block. 
 3. The cost of the robot should be around 4000 Rupees.
+4. Use only the materials provided.
 
 
 |Problem definition version  1.2|
@@ -77,10 +76,8 @@ Based on the information gathered through interaction with client, initial surve
 ## Establish functions 
 
 1. The machine should detect the blocks.
-
-2. Machine should work on smooth and rugged surface.
-
-3. It should indicate when the battery is low.
+2. automated or manual.
+3. machine should have 360 degree rotation.
 4. Build a two storied castle or more.
 
 |Problems definition version 1.3|
