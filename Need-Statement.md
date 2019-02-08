@@ -31,7 +31,7 @@ I made this project mainly to learn using servos with arduino. Of course I could
 
 ![Shiva](http://linksprite.com/wiki/images/thumb/c/c1/Palletizing_Robot_Arm_A.jpg/500px-Palletizing_Robot_Arm_A.jpg)
 
-## **Working Principle**
+## **Working Principle of a basic castle building robot**
 The basic function of a castle building robot is done by its joints. Joints are analogous to human joints and are used to join the two consecutive rigid bodies in the robot. They can be rotary joint or linear joint. To add a joint to any link of a robot, we need to know about the degrees of freedom and degrees of movement for that body part. Degrees of freedom implement the linear and rotational movement of the body and Degrees of movement imply the number of axis the body can move.A simple pick and place robot consists of two rigid bodies on a moving base, connected together with rotary joint. A rotary joint is a one which provides rotation in 360 degrees around any one of the axes.
 
 The bottom or the base is attached with wheels which provide linear movement.
@@ -75,7 +75,7 @@ Basic components used:
 |Sensors|Robotic sensors are used to estimate a robot's condition and environment. These signals are passed to a controller to enable appropriate behavior.|https://en.wikipedia.org/wiki/Robotic_sensors|
 |Controller|The controller functions as the "brain" of the robot. The controller can also network to other systems, so that the robot may work together with other machines, processes, or robots.|http://www.electronicsteacher.com/robotics/robotics-technology/controllers.php|
 
-# **Direct solution to problem**
+
 
 # **Expertise of different branches involved**
 
