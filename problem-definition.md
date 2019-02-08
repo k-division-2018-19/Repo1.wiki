@@ -30,25 +30,25 @@
 |01|Builds a mini castle .|
 |02|Machine should work on smooth and rugged surface.|
 |03|Precision and accuracy in building the castle.|
-|04|Portability.|
+|04|The robot should be portable.|
 
 ## Prioritize the identified design objectives
 
 Priority among various objectives is set through a technique called Pair-wise Comparison             Chart (PCC) 
 
-|Objectives|Builds a mini castle|Work on smooth and rugged surface|Precision and accuracy in building a castle|Portability|Score|
+|Objectives|Builds a mini castle|Work on smooth and rugged surface|Precision and accuracy in building a castle|Portability of robot|Score|
 |:---------|:---------------:|:---:|:---------:|:-------:|:----:|
 |Builds a mini castle|***|1|1|1|3|
 |Work on smooth and rugged surface|0|***|1|1|2|
 |Precision and accuracy in building the castle|0|0|***|1|1|
-|Portability|0|0|0|***|0|
+|Portability of robot|0|0|0|***|0|
 
 
 ### Rank the objectives in order of decreasing value of importance and the list is  
-1. Builds a mini castle
+1. Builds a mini castle.
 2. Work on smooth and rugged surface.
 3. Precision and accuracy in building the castle
-4. Portability
+4. The robot should be Portable.
 
 Based on the information gathered through interaction with client, initial survey and completing phase the problem definition is formulated as follows :-
 
