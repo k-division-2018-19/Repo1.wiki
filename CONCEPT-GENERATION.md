@@ -24,22 +24,21 @@ Design a castle building robot which works on smooth and rugged surface, builds 
 
 
 # User interaction System
-### Storage
+### detection of blocks
 Steps|User Actions | system behavior|
 -|-|-|
-1||Indicate if paper rack is empty|
-2|Load Paper||
-3||Accept paper|
-4||Store paper|
-
-### Design Input
+1|place the blocks|detect the block|
+2||sense the shape of block|
+3|||
+4|||
+### semi-automatic
 Steps|User Actions | system behavior|
 -|-|-|
 1|Give the design to the computer||
 2||Accept design and generate code|
 3||Upload the code|
 
-### Cutting
+### 360 degree rotation
 Steps|User Actions | system behavior|
 -|-|-|
 1| Enter the required design||
@@ -47,13 +46,31 @@ Steps|User Actions | system behavior|
 3||Adjust the blade|
 4||Paper is cut in required design|
 
-### Cleaning
+### build a two storied castle or more
 Steps|User Actions | system behavior|
 -|-|-|
 1||Indicates that paper is cut|
 2|Input if cleaning is required||
 3||Accepts input|
 4||Cleans the remaining bits of paper|
+
+### indication of completion of castle with beep
+Steps|User Actions | system behavior|
+-|-|-|
+1||Indicates that paper is cut|
+2|Input if cleaning is required||
+3||Accepts input|
+4||Cleans the remaining bits of paper|
+
+### detect the color of block
+Steps|User Actions | system behavior|
+-|-|-|
+1||Indicates that paper is cut|
+2|Input if cleaning is required||
+3||Accepts input|
+4||Cleans the remaining bits of paper|
+
+
 # **FUNCTIONAL TREE**
 ![screenshot 10](https://user-images.githubusercontent.com/46972111/52736550-1d324100-2ff0-11e9-80db-0820b357729a.png)
 
