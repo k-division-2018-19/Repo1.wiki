@@ -35,7 +35,12 @@ Design a castle building robot which works on smooth and rugged surface, builds 
 ![screenshot 13](https://user-images.githubusercontent.com/47129857/52900239-919bf880-3219-11e9-93b0-23a3a894eb63.png)
 
 
+## Morphological chart
 
-
+|function|Mean 1|Mean 2|Mean 3|Mean 4|
+|--------|------|------|-------|------|
+||||||
+||||||
+||||||
 
 
