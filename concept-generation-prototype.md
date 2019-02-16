@@ -9,8 +9,9 @@ Design a castle building robot which works on smooth and rugged surface, builds 
 
 |input|output|
 |-----|------| 
-|_______|_________|
-|______|________|
+|electrical energy|mechanical construction|
+|building block(materials)|assembling into a castle|
+|building pattern(data)|proper arrangement|
 
 
 ### Black Box representation:
@@ -39,8 +40,8 @@ Design a castle building robot which works on smooth and rugged surface, builds 
 
 |function|Mean 1|Mean 2|Mean 3|Mean 4|
 |--------|------|------|-------|------|
-|detect the block|IR sensors|proximity sensors|||
-|grasp the block|robotic arms||||
-||||||
+|detect the block|IR sensors|proximity sensors|color detector sensor||
+|picking of block||base wheels|||
+|place the block|code-fed mechanism|robotic arms|buzzer notification|analog display|
 
 
