@@ -9,11 +9,17 @@ Design a castle building robot which works on smooth and rugged surface, builds 
 
 ## **The main functions of the paper cutting machine are following**
 
+
 1.The machine should detect the blocks of a particular geometric shape(i.e) cubes,cups.
+
 2.Semi-automatic.
+
 3.machine should have 360 degree rotation.
+
 4.Build a two storied castle or more.
+
 5.Indication on completion of castle with beep.
+
 6.Detect colour of the blocks.
 
 
