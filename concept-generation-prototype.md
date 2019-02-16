@@ -24,6 +24,9 @@ Design a castle building robot which works on smooth and rugged surface, builds 
 3.  The robot should accurately place the blocks.
 
 
+![screenshot 10](https://user-images.githubusercontent.com/47129857/52899719-22bba100-3213-11e9-9e05-62a3113e1c92.png)
+
+
 
 
 
