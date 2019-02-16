@@ -3,13 +3,9 @@
 
 Design a castle building robot which works on smooth and rugged surface, builds the castle with precision and accuracy,is durable and portable. The size of robot should be 30x30x30cm and should sustain a weight of around 100g. It can only use the materials provided.The robot should be able to detect the blocks, should be semi-automatic, should have 360 degree rotation , build a two storied castle or more,indicate on completion of castle with a beep and detect the colour of the block.
 
-# **FUNCTIONS**
 
-## Main Functions
 
-1.  The robot must Sense the blocks .
-2.  The robot should be able to pick the blocks.
-3.  The robot should accurately place the blocks.
+
 
 |input|output|
 |-----|------| 
@@ -21,7 +17,18 @@ Design a castle building robot which works on smooth and rugged surface, builds 
 
 ![bbr](https://user-images.githubusercontent.com/47129857/52897555-1710b000-31fc-11e9-8a94-35e4d494f65d.jpg)
 
-### **FUNCTION TREE**
+### **List of functions of systems**
+
+1.  The robot must Sense the blocks .
+2.  The robot should be able to pick the blocks.
+3.  The robot should accurately place the blocks.
+
+
+
+
+
+### **Glass box representation**
+
 
 
 
