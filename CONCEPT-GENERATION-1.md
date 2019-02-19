@@ -29,8 +29,8 @@ Design a castle building robot which works on smooth and rugged surface, builds 
 
 ### **Glass box representation**
 
+![screenshot 31](https://user-images.githubusercontent.com/47129857/53007443-47a35480-345d-11e9-8ad8-5652a102a4f2.png)
 
-![screenshot 20](https://user-images.githubusercontent.com/47129857/53002934-e4f98b00-3453-11e9-9bf9-22deda28b730.png)
 
 
 ## Morphological chart
@@ -59,6 +59,12 @@ concept 3
 
 concept 4
 
-![4444](https://user-images.githubusercontent.com/47129857/52998792-284efc00-344a-11e9-9941-1c47d4d33aa3.png)
+
+![screenshot 29](https://user-images.githubusercontent.com/47129857/53006930-4291d580-345c-11e9-974b-a2db485bc944.png)
+
+concept 5
+
+
+![screenshot 30](https://user-images.githubusercontent.com/47129857/53007263-e5e2ea80-345c-11e9-9094-cf205eda3056.png)
 
 
