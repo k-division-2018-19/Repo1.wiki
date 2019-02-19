@@ -14,7 +14,7 @@ Design a castle building robot which works on smooth and rugged surface, builds 
 
 ### Black Box representation:
 
-![bb123](https://user-images.githubusercontent.com/47129857/53002242-41f44180-3452-11e9-86a2-80e609e43238.png)
+![screenshot 32](https://user-images.githubusercontent.com/47129857/53007837-11b2a000-345e-11e9-9abb-a52bd40e1c62.png)
 
 ### **List of functions of systems**
 
@@ -38,7 +38,7 @@ Design a castle building robot which works on smooth and rugged surface, builds 
 |function|Mean 1|Mean 2|Mean 3|Mean 4|
 |--------|------|------|-------|------|
 |detect the block|IR sensors|proximity sensors|photoelectric sensor|ultrasonic sensor|
-|picking of block|robotic arm|shifter mechanism|Vacuum suction|remote controlled|
+|picking of block|Claws|shifter mechanism|Vacuum suction|remote controlled|
 |place the block|code-fed |robotic arms|lifting mechanism|remote controlled mechanism|
 |indication on completion of castle|buzzer notification|analog display|LED display||
 |detect color of blocks|color detector sensor|RGB color sensor|
@@ -62,9 +62,7 @@ concept 4
 
 ![screenshot 29](https://user-images.githubusercontent.com/47129857/53006930-4291d580-345c-11e9-974b-a2db485bc944.png)
 
-concept 5
 
 
-![screenshot 30](https://user-images.githubusercontent.com/47129857/53007263-e5e2ea80-345c-11e9-9094-cf205eda3056.png)
 
 
