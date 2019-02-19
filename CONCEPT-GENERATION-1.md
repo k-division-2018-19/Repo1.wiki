@@ -38,7 +38,7 @@ Design a castle building robot which works on smooth and rugged surface, builds 
 |function|Mean 1|Mean 2|Mean 3|Mean 4|
 |--------|------|------|-------|------|
 |detect the block|IR sensors|proximity sensors|photoelectric sensor|ultrasonic sensor|
-|picking of block|Claws|shifter mechanism|Vacuum suction|remote controlled|
+|picking of block|Claws|Vacuum suction|remote controlled|
 |place the block|code-fed |robotic arms|lifting mechanism|remote controlled mechanism|
 |indication on completion of castle|buzzer notification|analog display|LED display||
 |detect color of blocks|color detector sensor|RGB color sensor|
