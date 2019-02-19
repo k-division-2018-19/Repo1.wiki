@@ -23,7 +23,8 @@ Design a castle building robot which works on smooth and rugged surface, builds 
 3.  The robot should accurately place the blocks.
 
 
-![screenshot 19](https://user-images.githubusercontent.com/47129857/53003005-065a7700-3454-11e9-8e3e-00231f3ca833.png)
+
+![screenshot 28](https://user-images.githubusercontent.com/47129857/53006367-17f34d00-345b-11e9-947a-72f84df5353e.png)
 
 
 ### **Glass box representation**
@@ -53,7 +54,8 @@ concept 2
 
 concept 3 
 
-![333](https://user-images.githubusercontent.com/47129857/52997806-934b0380-3447-11e9-88a0-1950338ff884.jpg)
+
+![screenshot 27](https://user-images.githubusercontent.com/47129857/53006574-76b8c680-345b-11e9-8fb1-5ea48c11e27c.png)
 
 concept 4
 
