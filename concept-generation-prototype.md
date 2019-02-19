@@ -56,4 +56,4 @@ Design a castle building robot which works on smooth and rugged surface, builds 
 ![333](https://user-images.githubusercontent.com/47129857/52997806-934b0380-3447-11e9-88a0-1950338ff884.jpg)
 
 
-
+![new doc 2019-02-18 2 _1](https://user-images.githubusercontent.com/47137510/52993792-70b2ed80-343b-11e9-8c42-ca19c4295b42.jpg)
