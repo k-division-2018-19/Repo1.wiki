@@ -48,3 +48,9 @@ Design a castle building robot which works on smooth and rugged surface, builds 
 |360 degree movement|ball wheels|mechanical legs|chain drives|conveyor belt|
 
 
+![new doc 2019-02-18_1](https://user-images.githubusercontent.com/47137510/52993727-38131400-343b-11e9-95e0-70b12559315e.jpg)
+![new doc 2019-02-18 1 _1](https://user-images.githubusercontent.com/47137510/52993751-49f4b700-343b-11e9-8b4f-0eebd8525abc.jpg)
+![photo-2019-02-19-10-14-19](https://user-images.githubusercontent.com/47137510/52993762-54af4c00-343b-11e9-94fb-5db4f02c5aa6.jpg)
+![new doc 2019-02-18 2 _1](https://user-images.githubusercontent.com/47137510/52993792-70b2ed80-343b-11e9-8c42-ca19c4295b42.jpg)
+
+
