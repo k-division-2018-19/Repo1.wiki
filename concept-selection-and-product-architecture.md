@@ -93,3 +93,5 @@ Justifications:
 
 ![screenshot 34 _li](https://user-images.githubusercontent.com/47129857/53224920-575cac00-369c-11e9-820d-667e7af243a4.jpg)
 
+## FUNCTIONAL TREE VS COMPONENT HIRARCHY
+![screenshot 35](https://user-images.githubusercontent.com/47129857/53228175-68aab600-36a6-11e9-9845-1a01a134da23.png)
