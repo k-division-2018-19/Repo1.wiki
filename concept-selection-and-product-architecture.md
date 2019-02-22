@@ -72,7 +72,6 @@ Justifications:
 |material interaction|yes|no|
 |spatial interaction|no|no| 
 
-explaination: 
 
 |Sub sysytem 2| sub system 1| sub system 3|
 |:----|:---------------|:---------------|
