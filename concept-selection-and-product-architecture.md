@@ -89,3 +89,8 @@ explaination:
 |material interaction|no|yes|
 |spatial interaction|no|yes|
 
+
+## CLUSTERING OF SUBFUNCTIONS TO FORM SUBSYSTEMS
+
+![screenshot 34 _li](https://user-images.githubusercontent.com/47129857/53224920-575cac00-369c-11e9-820d-667e7af243a4.jpg)
+
