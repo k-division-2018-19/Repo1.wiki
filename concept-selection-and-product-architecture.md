@@ -8,7 +8,7 @@
 |The robot should be portable|4|
 
 ## PUGH CHART
-|OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 4|DESIGN IDEA 3|DESIGN IDEA 4|
+|OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |:---------|-----|:------------|:------------|:------------|:------------|
 |Builds a mini castle|9|+|datum|+|+|
 |Machine should work on smooth and rugged surface|7|-|datum|-|+|
@@ -71,6 +71,8 @@ Justifications:
 |data interaction|yes|no|
 |material interaction|yes|no|
 |spatial interaction|no|no| 
+
+
 
 
 |Sub sysytem 2| sub system 1| sub system 3|
