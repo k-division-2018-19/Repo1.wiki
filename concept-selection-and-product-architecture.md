@@ -47,7 +47,7 @@ Justifications:
 
 |design idea no 4|Objective|score given|Justification|
 |:----|:---------|:--------|:------------|
-|4|Builds a mini castle|9|builds a castle effectively since it has movement in all directions|
+|4|Builds a mini castle|9|builds a castle effectively since it has movement in all planes|
 |-|Machine should work on smooth and rugged surface|7|Has strong standing support and it is a still machine.|
 |-|Precision and accuracy in building the castle|6|Overall movement.|
 |-|The robot should be portable|-4|Large in size|
