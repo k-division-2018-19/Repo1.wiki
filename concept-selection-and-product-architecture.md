@@ -40,7 +40,7 @@ Justifications:
 
 |design idea no 3|objective|score given|Justification|
 |:----|:---------|:--------|:------------|
-|3|Builds a mini castle|9|Builds a castle effectively|
+|3|Builds a mini castle|9|Builds a castle effectively as compared to our random created designs.|
 |-|Machine should work on smooth and rugged surface|-7|Lack of support and unstable base.|
 |-|Precision and accuracy in building the castle|-6|Sliding mechanism is not precise in this design|
 |-|The robot should be portable|4|Compact design.|
