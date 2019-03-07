@@ -67,32 +67,32 @@ Justifications:
 
 |Sub sysytem 1| sub system2| sub system 3|
 |:----|:---------------|:---------------|
-|energy interaction|yes|yes|
+|energy interaction|No|No|
 |data interaction|yes|no|
 |material interaction|yes|no|
 |spatial interaction|no|no| 
 
-There is an electrical energy interaction and mechanical energy interaction from sub system 1 to sub system 2 and sub system 3 as there is an electrical energy conversion to mechanical energy in all the sub system.There is also a data interaction from sub system 1 to sub system 2 by the use of aurdino.Material interaction is also there as after sensing the blocks placing of blocks will take place. 
+There is data interaction from sub system 1 to sub system 2 by the use of arduino. Material interaction is also there as after sensing the blocks placing of blocks will take place. 
 
 
 |Sub sysytem 2| sub system 1| sub system 3|
 |:----|:---------------|:---------------|
-|energy interaction|yes|yes|
+|energy interaction|No|no|
 |data interaction|yes|yes|
 |material interaction|yes|yes|
 |spatial interaction|no|yes|
 
-There is an electrical energy interaction and mechanical energy interaction from sub system 2 to sub system 1 and sub system 3 as there is an electrical energy conversion to mechanical energy in all the sub system.There is also a data interaction from sub system 2 to sub system 1 and sub system 3 by the use of aurdino.Material interaction is also there as after sensing the blocks placing of blocks will take place in both the sub systems. 
+There is data interaction from sub system 2 to sub system 1 and sub system 3 by the use of arduino. Material interaction is also there as after sensing the blocks picking of blocks will take place in both the sub systems. 
 
 
 |Sub system 3| sub system 1| sub system 2|
 |:----|:---------------|:---------------|
-|energy interaction|yes|yes|
+|energy interaction|No|No|
 |data interaction|no|yes|
 |material interaction|no|yes|
 |spatial interaction|no|yes|
 
-There is an electrical energy interaction and mechanical energy interaction from sub system 3 to sub system 1 and sub system 2 as there is an electrical energy conversion to mechanical energy in all the sub system.There is also a data interaction from sub system 3 to sub system 1 and sub system 2 by the use of aurdino.Material interaction is also there as after sensing the blocks placing of blocks will take place in both the sub systems. 
+There is  data interaction from sub system 3 to sub system 1 and sub system 2 by the use of arduino. Material interaction is also there as after picking the blocks placing of blocks will take place in both the sub systems.  
 
 ## CLUSTERING OF SUBFUNCTIONS TO FORM SUBSYSTEMS
 
