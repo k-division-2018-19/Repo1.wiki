@@ -5,7 +5,7 @@
 
 
 ##   FLOWCHART OF CASTLE BUILDING ROBOT
-
+### Sub-System 1:Sensing the Blocks
 
 ##   CIRCUIT DIAGRAM CASTLE BUILDING ROBOT
 
@@ -27,10 +27,5 @@
 ## BILL OF MATERIALS
 ### Sprint:3-UPWARD AND DOWNWARD MOVEMENT OF THE CLAWS
 
-## FLOW CHART
-  ###Subsystem-1
-###Subsystem-2
-###Subsystem-3
-## CIRCUIT DIAGRAM
-  No specific circuit diagram
+
 
