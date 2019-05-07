@@ -1,5 +1,6 @@
  ## 3-D:Model Of all the sub-systems
 ![IMG-20190507-WA0000](https://user-images.githubusercontent.com/47104971/57294854-98365f80-70e6-11e9-81a3-04085b182bee.jpg)
+![IMG-20190507-WA0004](https://user-images.githubusercontent.com/47104971/57296622-08df7b00-70eb-11e9-9832-6b7a2ca34353.jpg)
 
 ### Sub-System 1:Sensing the Blocks
 
