@@ -4,14 +4,10 @@
 ![IMG-20190507-WA0000](https://user-images.githubusercontent.com/47104971/57294854-98365f80-70e6-11e9-81a3-04085b182bee.jpg)
 
 
-![Screenshot (15)]()
 ##   FLOWCHART OF CASTLE BUILDING ROBOT
-  ![FLOWCHART10]()
 
 
 ##   CIRCUIT DIAGRAM CASTLE BUILDING ROBOT
-
-![circuit25]()
 
 
 
