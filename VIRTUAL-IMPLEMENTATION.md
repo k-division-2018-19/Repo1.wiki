@@ -20,17 +20,20 @@
 
 ## Sub-System 2:Picking of the Blocks
    
- ![MOVEMENT OF THE SLIDER IN LEFT AND RIGHT DIRECTION]()
+ ![]()
 
 ## BILL OF MATERIALS
  ### Sprint:2
-![bomcutting]()
+![MOVEMENT OF THE SLIDER IN LEFT AND RIGHT DIRECTION]()
 
 ## Sub-System 3:Placing of the Blocks
 ## BILL OF MATERIALS
 ### Sprint:3
+![UPWARD AND DOWNWARD MOVEMENT OF THE CLAWS]
 ## FLOW CHART
-  No specific flow chart
+  ###Subsystem-1
+###Subsystem-2
+###Subsystem-3
 ## CIRCUIT DIAGRAM
   No specific circuit diagram
 
