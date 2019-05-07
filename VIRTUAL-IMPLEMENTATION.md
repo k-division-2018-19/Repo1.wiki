@@ -7,7 +7,7 @@
 ##   FLOWCHART OF CASTLE BUILDING ROBOT
 ### Sub-System 1:Sensing the Blocks
 ![IMG-20190507-WA0002](https://user-images.githubusercontent.com/47104971/57295250-b6e92600-70e7-11e9-8d08-cf8034b78ec7.jpg)
-
+### Sub-System 2:Picking of the Blocks
 
 ##   CIRCUIT DIAGRAM CASTLE BUILDING ROBOT
 
