@@ -10,6 +10,7 @@
 ### Sub-System 2:Picking of the Blocks
 ![IMG-20190507-WA0001](https://user-images.githubusercontent.com/47104971/57295432-1b0bea00-70e8-11e9-8f6d-a86aaeb51168.jpg)
 ### Sub-System 3:Placing of the Blocks
+![IMG-20190507-WA0003](https://user-images.githubusercontent.com/47104971/57295529-60301c00-70e8-11e9-8e69-776ef1603f5a.jpg)
 
 ##   CIRCUIT DIAGRAM CASTLE BUILDING ROBOT
 
