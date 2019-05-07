@@ -16,7 +16,7 @@
 
 ##   BILL OF MATERIALS
   ### Sprint:1
-![bomfinal]()
+![MOVING OF THE SLIDERS]()
 
 ## Sub-System 2:Picking of the Blocks
    
