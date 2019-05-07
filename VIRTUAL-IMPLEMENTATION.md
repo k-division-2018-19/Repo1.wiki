@@ -4,17 +4,6 @@
 ![IMG-20190507-WA0000](https://user-images.githubusercontent.com/47104971/57294854-98365f80-70e6-11e9-81a3-04085b182bee.jpg)
 
 
-##   FLOWCHART OF CASTLE BUILDING ROBOT
-### Sub-System 1:Sensing the Blocks
-![IMG-20190507-WA0002](https://user-images.githubusercontent.com/47104971/57295250-b6e92600-70e7-11e9-8d08-cf8034b78ec7.jpg)
-### Sub-System 2:Picking of the Blocks
-![IMG-20190507-WA0001](https://user-images.githubusercontent.com/47104971/57295432-1b0bea00-70e8-11e9-8f6d-a86aaeb51168.jpg)
-### Sub-System 3:Placing of the Blocks
-![IMG-20190507-WA0003](https://user-images.githubusercontent.com/47104971/57295529-60301c00-70e8-11e9-8e69-776ef1603f5a.jpg)
-
-##   CIRCUIT DIAGRAM CASTLE BUILDING ROBOT
-
-
 
 ##   BILL OF MATERIALS
   ### Sprint:1-MOVING OF THE SLIDERS IN FORWARD AND BACKWARD DIRECTION
@@ -33,4 +22,15 @@
 ### Sprint:3-UPWARD AND DOWNWARD MOVEMENT OF THE CLAWS
 
 
+
+
+##   CIRCUIT DIAGRAM CASTLE BUILDING ROBOT
+
+##   FLOWCHART OF CASTLE BUILDING ROBOT
+### Sub-System 1:Sensing the Blocks
+![IMG-20190507-WA0002](https://user-images.githubusercontent.com/47104971/57295250-b6e92600-70e7-11e9-8d08-cf8034b78ec7.jpg)
+### Sub-System 2:Picking of the Blocks
+![IMG-20190507-WA0001](https://user-images.githubusercontent.com/47104971/57295432-1b0bea00-70e8-11e9-8f6d-a86aaeb51168.jpg)
+### Sub-System 3:Placing of the Blocks
+![IMG-20190507-WA0003](https://user-images.githubusercontent.com/47104971/57295529-60301c00-70e8-11e9-8e69-776ef1603f5a.jpg)
 
