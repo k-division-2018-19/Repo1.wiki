@@ -16,11 +16,11 @@
 
 ##   BILL OF MATERIALS
   ### Sprint:1
-![MOVING OF THE SLIDERS]()
+![MOVING OF THE SLIDERS IN FORWARD AND BACKWARD DIRECTION]()
 
 ## Sub-System 2:Picking of the Blocks
    
- ![blade3d]()
+ ![MOVEMENT OF THE SLIDER IN LEFT AND RIGHT DIRECTION]()
 
 ## BILL OF MATERIALS
  ### Sprint:2
