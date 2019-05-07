@@ -1,4 +1,4 @@
-### Sub-System 1:Movement
+### Sub-System 1:Sensing the Blocks
 
  ## 3-D:Model
 ![Screenshot (14)]()
@@ -18,14 +18,15 @@
   ### Sprint:1
 ![bomfinal]()
 
-## Sub-System 2:
+## Sub-System 2:Picking of the Blocks
    
  ![blade3d]()
 
 ## BILL OF MATERIALS
  ### Sprint:2
 ![bomcutting]()
-## Sub-System 3:
+
+## Sub-System 3:Placing of the Blocks
 ## BILL OF MATERIALS
 ### Sprint:3
 ## FLOW CHART
