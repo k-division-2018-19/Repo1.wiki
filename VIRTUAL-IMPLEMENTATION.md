@@ -10,6 +10,7 @@
 
 ##   BILL OF MATERIALS
 ![Screenshot (5)](https://user-images.githubusercontent.com/47104971/57351167-7983a780-717e-11e9-8941-a0287393a496.png)
+![Screenshot (4)](https://user-images.githubusercontent.com/47104971/57351268-e0a15c00-717e-11e9-8355-aa957b23f950.png)
 
   
 ### Sprint:1-MOVING OF THE SLIDERS IN FORWARD AND BACKWARD DIRECTION
