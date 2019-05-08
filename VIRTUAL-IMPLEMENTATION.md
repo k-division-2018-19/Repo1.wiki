@@ -28,6 +28,17 @@
 
 
 ##   CIRCUIT DIAGRAM CASTLE BUILDING ROBOT
+### Sub-System 1
+
+![Screenshot (16)](https://user-images.githubusercontent.com/47104971/57350701-bbabe980-717c-11e9-8c4d-f13a6b3cf8b8.png)
+
+### Sub-System 2
+
+![Screenshot (17)](https://user-images.githubusercontent.com/47104971/57350773-ff9eee80-717c-11e9-9681-79aa98d8e476.png)
+
+### Sub-System 3
+
+![Screenshot (18)](https://user-images.githubusercontent.com/47104971/57350851-4c82c500-717d-11e9-94e1-2c2af9652ea1.png)
 
 ##   FLOWCHART OF CASTLE BUILDING ROBOT
 ### Sub-System 1:Sensing the Blocks
